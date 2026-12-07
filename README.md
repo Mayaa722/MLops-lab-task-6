@@ -24,7 +24,8 @@ local-ai-assistant/
 ├── app/
 │   └── main.py          # Gradio + FastAPI app that calls the local Ollama server
 ├── screenshots/
-│   └── app.png          # Working app: prompt + generated function
+│   ├── app.png          # Working app: palindrome function
+│   └── calculator.png   # Working app: calculator function
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -52,4 +53,10 @@ as a Python coding assistant. The model's answer is shown as Markdown in the Gra
 
 ## Screenshot
 
-![Working app](screenshots/app.png)
+**Palindrome function**
+
+![Palindrome function](screenshots/app.png)
+
+**Calculator function**
+
+![Calculator function](screenshots/calculator.png)
