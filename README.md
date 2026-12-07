@@ -24,7 +24,10 @@ local-ai-assistant/
 ├── app/
 │   └── main.py          # Gradio + FastAPI app that calls the local Ollama server
 ├── screenshots/
-│   └── calculator.png   # Working app: prompt + generated calculator function
+│   ├── calculator.png       # Calculator function
+│   ├── bank_account_1.png   # BankAccount class (part 1)
+│   ├── bank_account_2.png   # BankAccount class (part 2 + example)
+│   └── empty_prompt.png     # Empty prompt handling
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -50,6 +53,18 @@ local-ai-assistant/
 `http://localhost:11434/api/generate` with a system prompt that tells the model to act
 as a Python coding assistant. The model's answer is shown as Markdown in the Gradio UI.
 
-## Screenshot
+## Screenshots
+
+**Calculator function**
 
 ![Calculator function](screenshots/calculator.png)
+
+**BankAccount class**
+
+![BankAccount class part 1](screenshots/bank_account_1.png)
+
+![BankAccount class part 2](screenshots/bank_account_2.png)
+
+**Empty prompt handling**
+
+![Empty prompt](screenshots/empty_prompt.png)
